@@ -333,16 +333,16 @@
         },
         {
             "name": "libpurecontent/sinenomine",
-            "version": "v1.4.0",
+            "version": "v1.5.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/libpurecontent/sinenomine.git",
-                "reference": "47993a5779cc0eef7ddfaedb7a5f4dd194c5b61b"
+                "reference": "ccdd53cf1011dd1a1483b25936f65228c89cdff8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/libpurecontent/sinenomine/zipball/47993a5779cc0eef7ddfaedb7a5f4dd194c5b61b",
-                "reference": "47993a5779cc0eef7ddfaedb7a5f4dd194c5b61b",
+                "url": "https://api.github.com/repos/libpurecontent/sinenomine/zipball/ccdd53cf1011dd1a1483b25936f65228c89cdff8",
+                "reference": "ccdd53cf1011dd1a1483b25936f65228c89cdff8",
                 "shasum": ""
             },
             "require": {
@@ -371,9 +371,9 @@
             "description": "PHP library sinenomine within the pureContent library suite",
             "support": {
                 "issues": "https://github.com/libpurecontent/sinenomine/issues",
-                "source": "https://github.com/libpurecontent/sinenomine/tree/v1.4.0"
+                "source": "https://github.com/libpurecontent/sinenomine/tree/v1.5.0"
             },
-            "time": "2026-11-13T22:33:41+00:00"
+            "time": "2026-12-11T22:34:35+00:00"
         },
         {
             "name": "libpurecontent/timedate",
