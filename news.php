@@ -6,6 +6,14 @@
 # Class to create a news management system
 class news extends frontControllerApplication
 {
+	# Class properties
+	private $siteUrls;
+	private $userDetails;
+	private $photographDirectoryOriginals;
+	private $photographDirectoryMain;
+	private $photographDirectoryThumbnail;
+	
+	
 	# Function to assign defaults additional to the general application defaults
 	public function defaults ()
 	{
