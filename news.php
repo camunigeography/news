@@ -653,13 +653,13 @@ class news extends frontControllerApplication
 			
 			# URL internal
 			$delimiter = '@';
-			$articles[$key]['url'] = preg_replace ($delimiter . '^' . addcslashes ('https?://' . $this->siteUrls[$firstSite] . '/', $delimiter) . $delimiter, '/', $article['url']);
+			$articles[$key]['url'] = preg_replace ($delimiter . '^' . addcslashes ('https?://' . $this->siteUrls[$firstSite] . '/', $delimiter) . $delimiter, '/', $article['url'] ?? '');
 			
 			# Article text (abbreviated and longer)
 			foreach ($articleRichtextFields as $articleRichtextField) {
 				
 				# Strip server name part
-				$articles[$key][$articleRichtextField] = preg_replace ($delimiter . addcslashes (' href="' . 'https?://' . $this->siteUrls[$firstSite] . '/', $delimiter) . $delimiter, ' href="/', $articles[$key][$articleRichtextField]);
+				$articles[$key][$articleRichtextField] = preg_replace ($delimiter . addcslashes (' href="' . 'https?://' . $this->siteUrls[$firstSite] . '/', $delimiter) . $delimiter, ' href="/', $articles[$key][$articleRichtextField] ?? '');
 				
 				# Normalise target="_blank" cases
 				$articles[$key][$articleRichtextField] = str_replace (' target="_blank"', '', $articles[$key][$articleRichtextField]);
@@ -741,7 +741,7 @@ class news extends frontControllerApplication
 		if (!$imageLocation = $this->imageLocation ($article)) {return false;}
 		
 		# Compile the image
-		$imageCredit = htmlspecialchars ($article['imageCredit']);
+		$imageCredit = htmlspecialchars ($article['imageCredit'] ?? '');
 		$html = "<p" . ($alignright ? ' class="right"' : '') . "><a href=\"{$article['primaryUrl']}\"><img src=\"{$imageLocation}\" alt=\"{$imageCredit}\" title=\"{$imageCredit}\" border=\"0\" /></a></p>";
 		
 		# Return the HTML
